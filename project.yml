@@ -1,0 +1,27 @@
+name: FLX4Verify
+options:
+  bundleIdPrefix: com.kizuki
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  FLX4Verify:
+    type: application
+    platform: iOS
+    sources:
+      - Sources/FLX4Verify
+    info:
+      path: Sources/FLX4Verify/Info.plist
+      properties:
+        CFBundleDisplayName: FLX4 Verify
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIRequiresFullScreen: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kizuki.flx4verify
+        TARGETED_DEVICE_FAMILY: "2"
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
